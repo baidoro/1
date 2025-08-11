@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 引入Tailwind CSS（无需本地文件） -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 字体图标 -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css"
+    />
+    <!-- 动画库 -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/animate.css@4.1.1/animate.min.css"
+    />
+    <title>高级炫酷网站实例</title>
+    <style>
+        /* 粒子背景（自动加载） */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: #0b0c10;
+        }
+
+        /* 自定义渐变文字 */
+        .gradient-text {
+            background: linear-gradient(90deg, #66fcf1, #1f2833);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* 视差滚动容器 */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- 粒子背景 -->
+    <div id="particles-js"></div>
+
+    <!-- 导航栏 -->
+    <nav
+        class="fixed w-full flex items-center justify-between px-8 py-4 transition-all duration-300"
+        id="navbar"
+    >
+        <div class="text-2xl font-bold gradient-text">
+            <<i class="bi bi-code-slash"></</i> 极创空间
+        </div>
+        <ul class="flex space-x-6 text-gray-300">
+            <li><a href=" " class="hover:gradient-text">首页</a ></li>
+            <li><a href="#services" class="hover:gradient-text">服务</a ></li>
+            <li><a href="#showcase" class="hover:gradient-text">案例</a ></li>
+            <li><a href="#contact" class="hover:gradient-text">联系</a ></li>
+        </ul>
+    </nav>
+
+    <!-- 英雄区（全屏+视差） -->
+    <section
+        id="hero"
+        class="h-screen flex items-center justify-center parallax"
+        style="background-image: url('https://images.unsplash.com/photo-1617224655143-1be057d88166?w=1920')"
+    >
+        <div class="text-center animate__animated animate__fadeInUp">
+            <h1 class="text-6xl font-bold mb-4 gradient-text">
+                重塑数字体验
+            </h1>
+            <p class="text-2xl text-gray-300 mb-8">
+                用代码构建未来，让设计触动人心
+            </p >
+            <a
+                href="#services"
+                class="px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold rounded hover:from-cyan-600 hover:to-blue-600"
+                >探索服务</a
+            >
+        </div>
+    </section>
+
+    <!-- 服务模块 -->
+    <section id="services" class="py-16 px-8">
+        <div class="max-width-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-8 gradient-text">
+                核心服务
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 服务卡片1 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-cyan-500/30 transition-all"
+                >
+                    <div class="text-4xl text-cyan-500 mb-4">
+                        <<i class="bi bi-laptop"></</i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">网站开发</h3>
+                    <p class="text-gray-400">
+                        响应式设计 + 交互动效，覆盖全平台终端
+                    </p >
+                </div>
+                <!-- 服务卡片2 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-pink-500/30 transition-all"
+                >
+                    <div class="text-4xl text-pink-500 mb-4">
+                        <<i class="bi bi-phone"></</i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">APP开发</h3>
+                    <p class="text-gray-400">
+                        原生体验 + 跨平台方案，覆盖iOS/Android
+                    </p >
+                </div>
+                <!-- 服务卡片3 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-green-500/30 transition-all"
+                >
+                    <div class="text-4xl text-green-500 mb-4">
+                        <<i class="bi bi-bullseye"></</i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">品牌设计</h3>
+                    <p class="text-gray-400">
+                        从VI到UI全链路设计，塑造差异化品牌
+                    </p >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 案例展示 -->
+    <section id="showcase" class="py-16 px-8 bg-gray-800/50">
+        <div class="max-width-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-8 gradient-text">
+                精品案例
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 案例卡片1 -->
+                <div
+                    class="bg-cover bg-center rounded-lg"
+                    style="
+                        background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600');
+                        height: 400px;
+                    "
+                >
+                    <div
+                        class="h-full flex items-end p-6 bg-gradient-to-t from-black/80 to-transparent"
+                    >
+                        <h3 class="text-2xl font-bold text-white">
+                            时尚电商平台
+                        </h3>
+                    </div>
+                </div>
+                <!-- 案例卡片2 -->
+                <div
+                    class="bg-cover bg-center rounded-lg"
+                    style="
+                        background-image: url('https://images.unsplash.com/photo-1497215842964-222b430dc094?w=600');
+                        height: 400px;
+                    "
+                >
+                    <div
+                        class="h-full flex items-end p-6 bg-gradient-to-t from-black/80 to-transparent"
+                    >
+                        <h3 class="text-2xl font-bold text-white">
+                            企业智能管理系统
+                        </h3>
+                    </div>
+                </div>
+                <!-- 案例卡片3 -->
+                <div
+                    class="bg-cover bg-center rounded-lg"
+                    style="
+                        background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600');
+                        height: 400px;
+                    "
+                >
+                    <div
+                        class="h-full flex items-end p-6 bg-gradient-to-t from-black/80 to-transparent"
+                    >
+                        <h3 class="text-2xl font-bold text-white">
+                            艺术展览官网
+                        </h3>
+                    </div>
+                </div>
+                <!-- 案例卡片4 -->
+     
